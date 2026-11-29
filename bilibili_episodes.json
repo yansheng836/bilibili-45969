@@ -880,6 +880,14 @@
         "type_title": "正片"
     },
     {
+        "id": 6613857,
+        "long_title": "神船",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6613857",
+        "title": "111",
+        "type": 0,
+        "type_title": "正片"
+    },
+    {
         "id": 8012712,
         "long_title": "上苍现身，神舟破禁",
         "share_url": "https://www.bilibili.com/bangumi/play/ep8012712",
@@ -2124,6 +2132,14 @@
         "long_title": "",
         "share_url": "https://www.bilibili.com/bangumi/play/ep6614055",
         "title": "第111集预告",
+        "type": 2,
+        "type_title": "特别花絮"
+    },
+    {
+        "id": 6614056,
+        "long_title": "",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6614056",
+        "title": "第112集预告",
         "type": 2,
         "type_title": "特别花絮"
     }
