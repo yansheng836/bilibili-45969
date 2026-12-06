@@ -888,6 +888,14 @@
         "type_title": "正片"
     },
     {
+        "id": 6613858,
+        "long_title": "陷阱",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6613858",
+        "title": "112",
+        "type": 0,
+        "type_title": "正片"
+    },
+    {
         "id": 8012712,
         "long_title": "上苍现身，神舟破禁",
         "share_url": "https://www.bilibili.com/bangumi/play/ep8012712",
@@ -2140,6 +2148,14 @@
         "long_title": "",
         "share_url": "https://www.bilibili.com/bangumi/play/ep6614056",
         "title": "第112集预告",
+        "type": 2,
+        "type_title": "特别花絮"
+    },
+    {
+        "id": 6614057,
+        "long_title": "",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6614057",
+        "title": "第113集预告",
         "type": 2,
         "type_title": "特别花絮"
     }
