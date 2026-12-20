@@ -897,9 +897,17 @@
     },
     {
         "id": 6613859,
-        "long_title": "父与子",
+        "long_title": "树中人",
         "share_url": "https://www.bilibili.com/bangumi/play/ep6613859",
         "title": "113",
+        "type": 0,
+        "type_title": "正片"
+    },
+    {
+        "id": 6613860,
+        "long_title": "父与子",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6613860",
+        "title": "114",
         "type": 0,
         "type_title": "正片"
     },
@@ -2172,6 +2180,14 @@
         "long_title": "",
         "share_url": "https://www.bilibili.com/bangumi/play/ep6614058",
         "title": "第114集预告",
+        "type": 2,
+        "type_title": "特别花絮"
+    },
+    {
+        "id": 6614059,
+        "long_title": "",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6614059",
+        "title": "第115集预告",
         "type": 2,
         "type_title": "特别花絮"
     }
