@@ -912,6 +912,30 @@
         "type_title": "正片"
     },
     {
+        "id": 6613861,
+        "long_title": "率性所行",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6613861",
+        "title": "115",
+        "type": 0,
+        "type_title": "正片"
+    },
+    {
+        "id": 9404391,
+        "long_title": "",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep9404391",
+        "title": "秦牧新衣展示PV",
+        "type": 1,
+        "type_title": "预告"
+    },
+    {
+        "id": 9404105,
+        "long_title": "",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep9404105",
+        "title": "上苍篇预热PV",
+        "type": 1,
+        "type_title": "预告"
+    },
+    {
         "id": 8012712,
         "long_title": "上苍现身，神舟破禁",
         "share_url": "https://www.bilibili.com/bangumi/play/ep8012712",
@@ -2188,6 +2212,14 @@
         "long_title": "",
         "share_url": "https://www.bilibili.com/bangumi/play/ep6614059",
         "title": "第115集预告",
+        "type": 2,
+        "type_title": "特别花絮"
+    },
+    {
+        "id": 6614060,
+        "long_title": "",
+        "share_url": "https://www.bilibili.com/bangumi/play/ep6614060",
+        "title": "第116集预告",
         "type": 2,
         "type_title": "特别花絮"
     }
